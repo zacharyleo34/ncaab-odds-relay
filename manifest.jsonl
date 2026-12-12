@@ -6,3 +6,4 @@
 {"path": "odds/20261211/20261211T0704Z.json.gz", "pulled_at_utc": "2026-12-11T07:04:32Z", "games_next_16h": 1, "x-requests-remaining": "19966", "x-requests-used": "34"}
 {"path": "odds/20261211/20261211T1455Z.json.gz", "pulled_at_utc": "2026-12-11T14:55:46Z", "games_next_16h": 14, "x-requests-remaining": "19965", "x-requests-used": "35"}
 {"path": "odds/20261212/20261212T0701Z.json.gz", "pulled_at_utc": "2026-12-12T07:01:59Z", "games_next_16h": 68, "x-requests-remaining": "19964", "x-requests-used": "36"}
+{"path": "odds/20261212/20261212T1442Z.json.gz", "pulled_at_utc": "2026-12-12T14:42:26Z", "games_next_16h": 91, "x-requests-remaining": "19963", "x-requests-used": "37"}
