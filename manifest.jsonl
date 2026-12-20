@@ -28,3 +28,4 @@
 {"path": "odds/20261219/20261219T2138Z.json.gz", "pulled_at_utc": "2026-12-19T21:38:12Z", "games_next_16h": 26, "x-requests-remaining": "19929", "x-requests-used": "71"}
 {"path": "odds/20261220/20261220T0047Z.json.gz", "pulled_at_utc": "2026-12-20T00:47:46Z", "games_next_16h": 9, "x-requests-remaining": "19928", "x-requests-used": "72"}
 {"path": "odds/20261220/20261220T0448Z.json.gz", "pulled_at_utc": "2026-12-20T04:48:54Z", "games_next_16h": 19, "x-requests-remaining": "19927", "x-requests-used": "73"}
+{"path": "odds/20261220/20261220T1815Z.json.gz", "pulled_at_utc": "2026-12-20T18:15:23Z", "games_next_16h": 25, "x-requests-remaining": "19926", "x-requests-used": "74"}
